@@ -1,4 +1,4 @@
-#Ray Tracking Wiki
+#Ray Tracing Wiki
 ### Overview 
 A stochastic path tracer for direct and indirect illumination with simple geometries and basic lighting.
 
