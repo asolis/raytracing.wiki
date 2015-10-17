@@ -4,5 +4,6 @@ A stochastic path tracer for direct and indirect illumination with simple geomet
 
 The complete set of features implemented in this project is the following:  Monte Carlo integration, Russian Roulette, ray-object intersections, light-emitting objects (luminaires), indirect illumination, direct illumination, hyper-threading, camera model (perspective and parallel projection), antialiasing, exposure, important sampling, scene parser, and materials (Lambertian, specular, imperfect specular, smooth dialectric, and diffuse-specular surfaces). 
 
+[[https://raw.githubusercontent.com/wiki/asolis/raytracing/images/home.jpg]]
 
 
