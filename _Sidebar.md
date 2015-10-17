@@ -1,1 +1,1 @@
-Download [presentation (pdf)]([[https://raw.githubusercontent.com/wiki/asolis/raytracing/images/presentation.pdf]])
+Download [presentation (pdf)](https://raw.githubusercontent.com/wiki/asolis/raytracing/images/presentation.pdf)
