@@ -1,3 +1,7 @@
 # Global Illumination.
 
 ##A stochastic path tracer for direct and indirect illumination with simple geometries and basic lighting.
+
+Path tracing is a technique to render images in computers. The idea behind this technique is simple but unfortunately, with a high computational cost. Starting from the eye or camera, we trace the path of light through pixels in an image plane and simulate the effects of its encounters with objects in the scene. The technique is capable of simulating various optical effects and gives high visual realism. Some of these effects (reflexion, refraction, shadows, etc..) are implemented in this project 
+
+The structure of the path tracing algorithm could be simply explained in three steps: ray generation, ray intersection, and computing the color of the pixel. These three steps are repeated for each pixel of the image. In the first step, a viewing ray is generated (initial position and direction of the ray) according to the camera model selected. In this implementation we could select perspective or orthogonal projection (see the Camera Model appendix). Second, we test the objects in the scene looking for the closest object that intersects the viewing ray. Finally, we compute the color (radiance) at the point of intersection and assign it to the pixel (see the Monte Carlo appendix). Computing the color (radiance) at the intersection point depends on the material and light contribution from the lights and other objects in the scene. 
